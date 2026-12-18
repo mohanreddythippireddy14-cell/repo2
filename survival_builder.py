@@ -41,6 +41,7 @@ def build(cfg):
     if cfg.get('pair'):
         from pair_rank import build as pair
         src=pair(path.read_bytes(),cfg['pair'])
+    src=src.replace('\r\n','\n')
     feat={k:FEATURES[k] for k in cfg['fields']}
     src=src.replace('def run(root, expected_split):','features='+repr(feat)+'\n'+EXTRA+'\ndef run(root, expected_split):')
     src=src.replace("    BASE.extend(history", "    enrich(root,'train',dev)\n    NUMERIC.extend(features)\n    BASE.extend(history")
@@ -56,5 +57,6 @@ def build(cfg):
         src=src.replace(old,new)
     if cfg.get('drop'):
         src=src.replace('    NUMERIC.extend(features)','    NUMERIC.remove('+repr(cfg['drop'])+')\n    NUMERIC.extend(features)')
+    assert src.count('oof=[]')==1
     compile(src,'candidate','exec')
     return src
