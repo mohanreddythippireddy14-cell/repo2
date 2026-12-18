@@ -1,0 +1,107 @@
+{
+  "10": {
+    "fields": [
+      "latest"
+    ]
+  },
+  "11": {
+    "fields": [
+      "first"
+    ]
+  },
+  "12": {
+    "fields": [
+      "latest",
+      "change"
+    ]
+  },
+  "13": {
+    "fields": [
+      "latest",
+      "change",
+      "weight"
+    ]
+  },
+  "14": {
+    "fields": [
+      "latest",
+      "change",
+      "weight",
+      "q1",
+      "q2",
+      "q3"
+    ]
+  },
+  "15": {
+    "fields": [
+      "latest",
+      "change",
+      "weight",
+      "q4",
+      "q5"
+    ]
+  },
+  "16": {
+    "fields": [
+      "latest",
+      "change",
+      "weight",
+      "q4",
+      "q5",
+      "pulse"
+    ]
+  },
+  "17": {
+    "fields": [
+      "latest",
+      "change",
+      "weight",
+      "q4",
+      "q5"
+    ],
+    "pair": 1
+  },
+  "18": {
+    "fields": [
+      "latest",
+      "change",
+      "weight",
+      "q4",
+      "q5"
+    ],
+    "pair": 1.5
+  },
+  "19": {
+    "fields": [
+      "latest",
+      "change",
+      "weight",
+      "q4",
+      "q5"
+    ],
+    "pair": 1,
+    "depth": 3
+  },
+  "20": {
+    "fields": [
+      "latest",
+      "change",
+      "weight",
+      "q4",
+      "q5"
+    ],
+    "pair": 1,
+    "iterations": 100
+  },
+  "21": {
+    "fields": [
+      "latest",
+      "change",
+      "weight",
+      "q4",
+      "q5"
+    ],
+    "pair": 1,
+    "linear": 0.25
+  }
+}
